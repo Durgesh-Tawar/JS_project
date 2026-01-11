@@ -1,0 +1,136 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+  min-height: 100vh;
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Wrapper */
+#wrapper {
+  background: #2b2b2b;
+  width: 420px;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Heading */
+#wrapper h1 {
+  margin-bottom: 15px;
+  font-size: 26px;
+}
+
+/* Description text */
+#wrapper p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+/* Form */
+.form {
+  margin-top: 20px;
+}
+
+/* Label */
+.form label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* Input field */
+#guessField {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+/* Submit Button */
+#subt {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#subt:hover {
+  background: #444;
+}
+
+/* Result section */
+.resultParas {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.resultParas p {
+  margin: 8px 0;
+}
+
+.guesses {
+  color: #ffcc00;
+}
+
+.lastResult {
+  color: #00ff99;
+  font-weight: bold;
+  text-align: center;
+}
+
+.lowOrHi {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/* ---------------- MOBILE RESPONSIVE ---------------- */
+@media (max-width: 480px) {
+  #wrapper {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #wrapper h1 {
+    font-size: 22px;
+  }
+
+  .form label {
+    font-size: 14px;
+  }
+
+  #guessField {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  #subt {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .resultParas {
+    font-size: 13px;
+  }
+}
